@@ -1,0 +1,237 @@
+:root {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --ink: #14212b;
+  --muted: #2f3e46; /* MÁS OSCURO */
+  --accent: #b45309;
+  --accent-dark: #7c2d12;
+  --line: #d5dfe5;
+  --focus: #0369a1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Barlow", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% -5%, #ffd9bf 0%, transparent 34%),
+    radial-gradient(circle at 90% 0%, #cbe5f3 0%, transparent 30%),
+    var(--bg);
+  line-height: 1.5;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  padding: 0.6rem 0.8rem;
+  background: #ffffff;
+  color: #000000;
+  border: 2px solid var(--focus);
+}
+
+.skip-link:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+  z-index: 1000;
+}
+
+.site-header {
+  padding: 1.2rem clamp(1rem, 4vw, 2.5rem);
+  border-bottom: 2px solid var(--line);
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(5px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand-wrap h1 {
+  margin: 0;
+  font-family: "Teko", sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3rem);
+  letter-spacing: 0.05em;
+}
+
+.tagline {
+  margin: 0;
+  color: var(--muted);
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding: 0;
+  margin: 0.8rem 0 0;
+}
+
+/* 🔥 FIX CONTRASTE LINKS */
+a {
+  color: #005fcc;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+main {
+  width: min(1100px, 94%);
+  margin: 1.2rem auto 2.5rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  align-items: center;
+  background: linear-gradient(160deg, #fff 0%, #f3f9fc 100%);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: clamp(1rem, 3vw, 2rem);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.hero h2,
+#catalogo-title,
+#precios-title,
+#contacto-title {
+  font-family: "Teko", sans-serif;
+  letter-spacing: 0.03em;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  margin-bottom: 0.4rem;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+.button-link,
+button {
+  display: inline-block;
+  border: none;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  background: var(--accent);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button-link:hover,
+button:hover {
+  background: var(--accent-dark);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.9rem;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+caption {
+  padding: 0.9rem;
+  font-weight: 700;
+}
+
+th,
+td {
+  border: 1px solid var(--line);
+  padding: 0.75rem;
+}
+
+thead {
+  background: #eaf3f8;
+}
+
+form {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1rem;
+  width: min(550px, 100%);
+}
+
+.field {
+  margin-bottom: 0.8rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+/* 🔥 FIX CONTRASTE FORM */
+input,
+select {
+  width: 100%;
+  border: 2px solid #5f7685;
+  border-radius: 8px;
+  padding: 0.65rem;
+}
+
+input:focus,
+select:focus {
+  border-color: #0369a1;
+  box-shadow: 0 0 0 2px rgba(3, 105, 161, 0.3);
+}
+
+#mensaje-form {
+  min-height: 1.3rem;
+  margin-top: 0.7rem;
+  font-weight: 600;
+}
+
+footer {
+  border-top: 2px solid var(--line);
+  padding: 1rem;
+  text-align: center;
+}
+
+@media (min-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr 1.2fr;
+  }
+}

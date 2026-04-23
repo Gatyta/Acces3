@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <!-- Metadatos base del documento -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ToroCorp: tienda de autos con catálogo, precios y formulario de contacto rápido." />
+    <link rel="icon" href="favicon.ico" />
+    <title>ToroCorp | Tienda de Autos</title>
+
+    <!-- Carga de fuentes externas para mejorar el estilo visual -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;800&family=Teko:wght@500;700&display=swap" rel="stylesheet" />
+
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Enlace de accesibilidad para teclado/lectores de pantalla -->
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <!-- Encabezado principal con marca y navegación -->
+    <header class="site-header">
+      <div class="brand-wrap">
+        <h1>ToroCorp</h1>
+        <p class="tagline">Potencia, seguridad y estilo sobre ruedas.</p>
+      </div>
+
+      <!-- Menú de navegación interna y enlace externo -->
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#precios">Precios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="https://www.toyota.com/" target="_blank" rel="noopener noreferrer">Inspiración de marca</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Contenido principal de la página -->
+    <main id="contenido-principal">
+      <!-- Hero: mensaje principal y llamada a la acción -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <h2 id="hero-title">Conduce tu próximo ToroCorp hoy</h2>
+          <p>Explora nuestros modelos urbanos, SUV y deportivos con garantía extendida y soporte personalizado.</p>
+          <a class="button-link" href="#contacto">Solicitar información</a>
+        </div>
+
+        <!-- Imagen principal del sitio -->
+        <img
+          src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+          alt="Auto deportivo rojo estacionado en carretera"
+          width="1200"
+          height="800"
+          loading="eager"
+        />
+      </section>
+
+      <!-- Catálogo de modelos en formato tarjetas -->
+      <section id="catalogo" aria-labelledby="catalogo-title">
+        <h2 id="catalogo-title">Modelos destacados</h2>
+        <div class="cards">
+          <!-- Tarjeta 1 -->
+          <article class="card">
+            <h3>Toro Urban X</h3>
+            <img
+              src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80"
+              alt="Sedán gris Toro Urban X visto de frente"
+              width="800"
+              height="500"
+              loading="lazy"
+            />
+            <p>Ideal para ciudad, excelente consumo y tecnología de asistencia al conductor.</p>
+            <a href="#precios">Ver precio</a>
+          </article>
+
+          <!-- Tarjeta 2 -->
+          <article class="card">
+            <h3>Toro SUV Plus</h3>
+            <img
+              src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80"
+              alt="SUV negro Toro SUV Plus en paisaje montañoso"
+              width="800"
+              height="500"
+              loading="lazy"
+            />
+            <p>Espacio para toda la familia, tracción inteligente y confort premium.</p>
+            <a href="#precios">Ver precio</a>
+          </article>
+
+          <!-- Tarjeta 3 -->
+          <article class="card">
+            <h3>Toro GT Pro</h3>
+            <img
+              src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=80"
+              alt="Coupé azul Toro GT Pro en pista"
+              width="800"
+              height="500"
+              loading="lazy"
+            />
+            <p>Rendimiento deportivo con aceleración superior y frenos de alto rendimiento.</p>
+            <a href="#precios">Ver precio</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Tabla de precios y consumo por modelo -->
+      <section id="precios" aria-labelledby="precios-title">
+        <h2 id="precios-title">Tabla de precios</h2>
+        <div class="table-wrap" role="region" aria-label="Tabla de precios de autos" tabindex="0">
+          <table>
+            <caption>Precio base y consumo estimado por modelo</caption>
+            <thead>
+              <tr>
+                <th scope="col">Modelo</th>
+                <th scope="col">Tipo</th>
+                <th scope="col">Precio (MXN)</th>
+                <th scope="col">Consumo (km/l)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Toro Urban X</th>
+                <td>Sedán</td>
+                <td>$389,000</td>
+                <td>18.2</td>
+              </tr>
+              <tr>
+                <th scope="row">Toro SUV Plus</th>
+                <td>SUV</td>
+                <td>$529,000</td>
+                <td>14.6</td>
+              </tr>
+              <tr>
+                <th scope="row">Toro GT Pro</th>
+                <td>Coupé</td>
+                <td>$699,000</td>
+                <td>12.3</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Formulario de contacto rápido -->
+      <section id="contacto" aria-labelledby="contacto-title">
+        <h2 id="contacto-title">Formulario rápido</h2>
+
+        <!-- novalidate permite validar manualmente desde JavaScript -->
+        <form id="form-contacto" novalidate>
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+
+          <div class="field">
+            <label for="modelo">Modelo de interés</label>
+            <select id="modelo" name="modelo" required>
+              <option value="">Selecciona una opción</option>
+              <option value="urban-x">Toro Urban X</option>
+              <option value="suv-plus">Toro SUV Plus</option>
+              <option value="gt-pro">Toro GT Pro</option>
+            </select>
+          </div>
+
+          <button type="submit">Enviar</button>
+          <p id="mensaje-form" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Pie de página con derechos y enlace al inicio -->
+    <footer>
+      <p>2026 ToroCorp. Todos los derechos reservados.</p>
+      <a href="#">Volver arriba</a>
+    </footer>
+
+    <!-- Script principal de interacción del formulario -->
+    <script src="script.js"></script>
+  </body>
+</html>
